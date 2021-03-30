@@ -5,9 +5,9 @@
  1. Hosting on Heroku (04/06/2021)
 
  2. New account creation, login, and guest/demo login (XX/XX/2021, 2 days)
-*  Users can sign up, sign in, log out
-*  Users can use a demo login to try the site
-*  Users can't use certain features without logging in (listing products & leaving comments/reviews)
+> *  Users can sign up, sign in, log out
+> *  Users can use a demo login to try the site
+> *  Users can't use certain features without logging in (listing products & leaving comments/reviews)
 
  3. Product Listings (XX/XX/2021 2 days)
 *  Logged in users can create products
