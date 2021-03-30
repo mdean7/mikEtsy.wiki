@@ -1,6 +1,6 @@
 # MVPs
 
-### mikEtsy is an Etsy clone. It is an ecommerce application that allows users to buy and sell custom made products from other users.
+### **mikEtsy** is an Etsy clone. It is an ecommerce application that allows users to buy and sell custom made products from other users.
 
  1. Hosting on Heroku (04/06/2021)
 
