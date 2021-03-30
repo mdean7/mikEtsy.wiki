@@ -1,9 +1,7 @@
-# Welcome to the mikEtsy wiki!
+**# Welcome to the mikEtsy wiki!**
 
-## MVPS
-### Product Listings
-### Shopping Cart
-### Comments / Reviews
-### Search
-### Bonus: Categories
-### Bonus: Favorites
+* ## MVPS
+* ## Schema
+* ## Sample State
+* ## Frontend routes and components
+* ## Backend routes
