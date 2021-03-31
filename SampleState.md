@@ -1,0 +1,63 @@
+```{
+  productListings: {
+    products: {
+      1: {
+        id: 1,
+        title: "Lightsaber",
+        description: "handmade star wars lightsaber",
+        price: 99.99,
+        userId: 113
+      },
+      2: {
+        id: 2,
+        title: "PuppersbasketTM",
+        description: "a basket for puppies",
+        price: 29.99,
+        userId: 253
+      },
+      3: {
+        id: 3,
+        title: "StormPupper Costume",
+        body: "storm trooper costume for a dog",
+        price: 49.99,
+        userId: 113
+      }
+    },
+    users: {
+      113: {
+        id: 113,
+        username: "HanShotFirst497"       
+      },
+      253: {
+        id: 253,
+        username: "FluffIsBest"
+      }
+    },
+    reviews {
+      1: {
+        id: 1,
+        title: "This is the weapon of a Jedi Knight...",
+        body: "Not as clumsy or random as a blaster; an elegant weapon for a more civilized age.",
+        productId: 1,
+        userId: 061
+      },
+      2: {
+        id: 2,
+        title: "A basket for puppies!?!?!",
+        body: "I now have an amazing hand crafted basket for all my fluffy puppies. 10/10 recommended!!!!",
+        productId: 2,
+        userId: 061
+      },
+    }
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false,
+    darkMode: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    productListingForm: ["Product title/body cannot be blank"],
+  },
+  session: { currentUserId: 253 }
+}```
