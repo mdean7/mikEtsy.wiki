@@ -1,4 +1,5 @@
-```{
+```javascript
+{
   productListings: {
     products: {
       1: {
@@ -61,3 +62,4 @@
   },
   session: { currentUserId: 253 }
 }
+```
