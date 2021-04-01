@@ -1,0 +1,22 @@
+* `/` 
+    * `Splash`
+* `/login`
+    * `SessionForm`
+*  `/signup`
+    * `SessionForm`
+*  `/cart`
+    * `CartIndex`
+        * `CartIndexItem`
+* `/users/:userId`
+   * `ProfileComponent`
+   * `ListingIndex`
+      * `ListingIndexItem`
+* `/listings`
+    * `ListingIndex`
+        * `ListingIndexItem`
+*  `/listing/new`
+   * `ListingForm`
+*  `/listings/:listingId`
+   * `ListingShow`
+*  `/listings/:listingId/edit`
+   * `ListingForm`
