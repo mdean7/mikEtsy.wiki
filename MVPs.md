@@ -17,6 +17,8 @@
 
  ### 4. Comments / Reviews (04/12/2021, 2 days)
 * Logged in users can comment/review products
+* Logged in users can edit their reviews
+* Logged in users can delete their reviews
 * The review / comment is displayed for each product listing
 
  ### 5. Shopping Cart (04/14/2021, 2 day)
