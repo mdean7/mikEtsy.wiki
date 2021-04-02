@@ -13,6 +13,7 @@
 * Logged in users can create products
 * Users can view a list of their products
 * Logged in users can edit their product listings
+* Logged in users can delete their product listings
 
  ### 4. Comments / Reviews (04/12/2021, 2 days)
 * Logged in users can comment/review products
