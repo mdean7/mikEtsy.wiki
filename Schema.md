@@ -33,7 +33,7 @@
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `title`      | string    | not null                       |
-| `body`       | string    | not null                       |
+| `body`       | text      | not null                       |
 | `product_id` | integer   | not null, indexed foreign key  |
 | `user_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
