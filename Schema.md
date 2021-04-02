@@ -39,6 +39,15 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
+## `order`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `total`      | integer   | not null                       |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
 * `user_id` references `users`
 * index on `user_id`
 * `product_id` references `product_listings`
