@@ -1,6 +1,6 @@
 ```javascript
 {
-  productListings: {
+  products: {
     products: {
       1: {
         id: 1,
