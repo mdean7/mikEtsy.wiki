@@ -9,14 +9,14 @@
         * `CartIndexItem`
 * `/users/:userId`
    * `ProfileComponent`
-   * `ListingIndex`
-      * `ListingIndexItem`
-* `/listings`
-    * `ListingIndex`
-        * `ListingIndexItem`
-*  `/listing/new`
-   * `ListingForm`
-*  `/listings/:listingId`
-   * `ListingShow`
-*  `/listings/:listingId/edit`
-   * `ListingForm`
+   * `ProductIndex`
+      * `ProductIndexItem`
+* `/products`
+    * `ProductIndex`
+        * `ProductIndexItem`
+*  `/products/new`
+   * `ProductForm`
+*  `/products/:productId`
+   * `ProductShow`
+*  `/products/:productId/edit`
+   * `ProductForm`
