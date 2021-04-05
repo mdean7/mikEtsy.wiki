@@ -9,13 +9,13 @@
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (listing products & leaving comments/reviews)
 
- ### 3. Product Listings (04/10/2021 2 days)
+ ### 3. Products (04/10/2021 2 days)
 * Logged in users can create products
 * Users can view a list of their products
-* Logged in users can edit their product listings
-* Logged in users can delete their product listings
+* Logged in users can edit their products 
+* Logged in users can delete their products 
 
- ### 4. Comments / Reviews (04/12/2021, 2 days)
+ ### 4. Reviews (04/12/2021, 2 days)
 * Logged in users can comment/review products
 * Logged in users can edit their reviews
 * Logged in users can delete their reviews
