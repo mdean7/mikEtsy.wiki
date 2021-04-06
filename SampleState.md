@@ -69,8 +69,10 @@
     darkMode: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    productListingForm: ["Product title/body cannot be blank"],
+      sessionErrors: {
+                   login: ["Incorrect username/password combination"],
+                   productListingForm: ["Product title/body cannot be blank"],
+      },
   },
   session: { currentUserId: 253 }
 }
