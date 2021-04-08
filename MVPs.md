@@ -2,7 +2,7 @@
 
  **mikEtsy** is an Etsy clone. It is an ecommerce application that allows users to buy and sell custom made products from other users.
 
-###   1. Hosting on Heroku (04/06/2021)
+###   1. Hosting on Heroku (04/06/2021, 0 days)
 
  ### 2. New account creation, login, and guest/demo login (04/08/2021, 2 days)
 * Users can sign up, sign in, log out
