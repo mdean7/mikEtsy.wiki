@@ -1,7 +1,18 @@
 ```javascript
 {
-  entities: {
-    products: {
+  entities: {   
+    users: {
+      113: {
+        id: 113,
+        username: "HanShotFirst497"       
+      },
+      253: {
+        id: 253,
+        username: "FluffIsBest"
+      }
+    }, 
+  },
+ products: {
       1: {
         id: 1,
         title: "Lightsaber",
@@ -27,17 +38,7 @@
         orderId: 123
       }
     },
-    users: {
-      113: {
-        id: 113,
-        username: "HanShotFirst497"       
-      },
-      253: {
-        id: 253,
-        username: "FluffIsBest"
-      }
-    },
-    reviews {
+   reviews {
       1: {
         id: 1,
         title: "This is the weapon of a Jedi Knight...",
@@ -62,7 +63,6 @@
         userId: 253
       },
     },
-  },
   ui: {
     loading: true/false,
     modal: true/false,
