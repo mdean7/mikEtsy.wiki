@@ -1,16 +1,16 @@
 ```javascript
 {
   entities: {   
-    users: {
-      113: {
-        id: 113,
-        username: "HanShotFirst497"       
-      },
-      253: {
-        id: 253,
-        username: "FluffIsBest"
-      }
-    }, 
+      users: {
+          113: {
+              id: 113,
+              username: "HanShotFirst497"       
+          },
+          253: {
+              id: 253,
+              username: "FluffIsBest"
+          }
+      }, 
   },
  products: {
       1: {
