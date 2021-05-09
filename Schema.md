@@ -60,3 +60,5 @@
 
 * `user_id` references `users`
 * index on `user_id`
+* `product_id` references `product_listings`
+* index on `product_id`
